@@ -100,8 +100,6 @@ Fora do ambiente corporativo, gosto de **surf, fotografia e viagens** — ativid
 
 ##  Experiência Profissional
 
-### CVC Corp — Tecnologia e Sistemas
-
 #### **Analista de Sistemas**
 *Sustentação, investigação e evolução de sistemas corporativos críticos do segmento de turismo.*
 
@@ -112,23 +110,7 @@ Fora do ambiente corporativo, gosto de **surf, fotografia e viagens** — ativid
 - **Governança de mudanças:** análise de impactos técnicos e funcionais, homologação, testes funcionais e acompanhamento de implantações em produção via GMUD.
 - **Articulação multidisciplinar:** interface direta entre Negócios, Sustentação e Engenharia de Software.
 
-#### **Analista de Suporte Técnico de TI** | *Ago/2017 – Dez/2018*
-- Atendimento e resolução de incidentes N2, assegurando a disponibilidade e estabilidade dos sistemas corporativos.
-- Identificação de anomalias operacionais e apoio na investigação de falhas recorrentes.
-- Documentação de soluções técnicas e procedimentos operacionais na base de conhecimento (KEDB).
-
 ---
-
-##  Certificações & Desenvolvimento Profissional
-
-| Certificação / Formação | Instituição |
-| :--- | :--- |
-| **Oracle Cloud Data Management 2023 Foundations Associate (1Z0-1105-23)** | Oracle |
-| **Lean Six Sigma Yellow Belt** | FM2S Educação e Consultoria |
-| **SQL Avançado para Engenharia e Análise de Dados** | Formação Complementar |
-| **Automação de Testes com Robot Framework** | Formação Complementar |
-| **Testes Automatizados WEB e API (Selenium, Requests e BDD)** | Formação Complementar |
-| **XML e Estruturas de Dados para Integrações Sistêmicas** | Formação Complementar |
 
 > [!NOTE]
 > Em evolução contínua nas frentes de engenharia de dados, automação com Python, arquitetura de sistemas e melhoria contínua de processos.
@@ -159,37 +141,14 @@ Este espaço reúne estudos, experimentos e soluções práticas voltadas à min
 
 ---
 
-##  GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PMinhaqui&show_icons=true&theme=github_dark_dimmed&include_all_commits=true&count_private=true&hide_border=true" height="170" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PMinhaqui&layout=compact&langs_count=8&theme=github_dark_dimmed&hide=html,css&hide_border=true" height="170" alt="Linguagens mais utilizadas" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PMinhaqui&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
 Contribuições GitHub
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-    <img alt="Animação das contribuições GitHub" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</p>
-
----
 
 ##  Vamos nos conectar?
 
 <p align="center">
   <a href="https://www.linkedin.com/in/philipe-minhaqui/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:pminhaqui@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.youtube.com/channel/UCsrypf9qhJcwHvY9vZ4g4ng" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
