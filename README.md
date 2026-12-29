@@ -1,160 +1,152 @@
-<div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=PMinhaqui.PMinhaqui" alt="Visitor Count" />
-</div>
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Ol%C3%A1%2C+eu+sou+Philipe+Minhaqui+Lacerda!;Analista+de+Sistemas+%26+Dados;8%2B+Anos+de+Experi%C3%AAncia+em+TI;Oracle+SQL+%7C+PL%2FSQL+%7C+MongoDB;Root+Cause+Analysis+%26+Integra%C3%A7%C3%B5es&center=true&size=25&width=680&height=55&color=36BCF7" alt="Apresentação animada" />
+
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Philipe Minhaqui Lacerda | Sistemas, Integrações, Dados e Automação">
+</p>
+
+<h3 align="center">Analista de Sistemas | Integrações | Dados | Automação</h3>
+
+<p align="center">
+  <strong>8+ anos de experiência em Tecnologia da Informação</strong>
+</p>
+
+<p align="center">
+  Investigo problemas, conecto sistemas e dados e busco transformar necessidades do negócio em soluções tecnológicas.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/philipe-minhaqui/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-</h1>
-
-<p align="center">
-  <strong>Analista de Sistemas | Integrações & APIs | Oracle SQL / PL-SQL | RCA | Governança de TI</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Experiência-8%2B%20Anos-2ea44f?style=for-the-badge" alt="8+ anos de experiência" />
-  <img src="https://img.shields.io/badge/Foco-Dados%20%26%20Sistemas-007ACC?style=for-the-badge" alt="Foco em Dados e Sistemas" />
-  <img src="https://img.shields.io/badge/Especialidade-RCA%20%26%20Integrações-orange?style=for-the-badge" alt="Especialidade RCA e Integrações" />
-  <img src="https://img.shields.io/badge/Local-São%20Paulo%2C%20Brasil-green?style=for-the-badge" alt="São Paulo, Brasil" />
-</p>
-
----
-
-##  Sobre Mim
-
-Profissional de Tecnologia com mais de **8 anos de experiência** na sustentação, diagnóstico e evolução de ecossistemas corporativos de alta criticidade e volumetria transacional, com forte atuação no segmento **B2B de turismo**.
-
-Minha atuação conecta **Negócios, Sustentação e Engenharia de Software**, combinando análise investigativa de dados, integração entre sistemas e governança de mudanças para garantir a estabilidade operacional e prevenir perdas financeiras.
-
-- **Engenharia & Análise de Dados:** Oracle SQL avançado, PL/SQL e MongoDB aplicados à auditoria, validação de regras de negócio e qualidade da informação.
-- **Root Cause Analysis (RCA):** investigação de incidentes complexos, diagnóstico sistêmico, prevenção de recorrências e mitigação de riscos.
-- **Integrações & APIs:** troubleshooting de serviços REST e SOAP, análise de payloads XML/JSON e rastreamento de logs.
-- **Governança & Operações:** gestão de mudanças em produção (GMUD), homologações, testes funcionais e práticas ITIL.
-- **Controles & Auditoria:** auditoria tributária e tarifária (IRRF, IOF), conciliação financeira e prevenção de *revenue leakage*.
-
-Minha formação em **Negócios Internacionais e Comércio Exterior** complementa minha base técnica com uma visão orientada a processos, regras comerciais e resultados.
-
-> [!IMPORTANT]
-> Meu principal objetivo é unir análise investigativa de dados, tecnologia e visão de negócios para resolver problemas estruturais, reduzir riscos operacionais e elevar a confiabilidade dos sistemas.
-
-Fora do ambiente corporativo, gosto de **surf, fotografia e viagens** — atividades que ampliam minha curiosidade e perspectiva sobre o mundo.
-
----
-
-##  Stack Tecnológica
-
-### Banco de Dados & Análise de Dados
-<p>
-  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL" />
-  <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/DBeaver-372923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
-  <img src="https://img.shields.io/badge/SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="SQL Developer" />
-</p>
-
-### Integrações & APIs
-<p>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API" />
-  <img src="https://img.shields.io/badge/SOAP-00599C?style=for-the-badge" alt="SOAP" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-  <img src="https://img.shields.io/badge/XML-FF6600?style=for-the-badge" alt="XML" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/SoapUI-6CB33F?style=for-the-badge" alt="SoapUI" />
-</p>
-
-### Linguagens, Automação & Desenvolvimento
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" alt="Robot Framework" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
-### Governança & Gestão de Sistemas
-<p>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/ITIL-003366?style=for-the-badge" alt="ITIL" />
-  <img src="https://img.shields.io/badge/GMUD-Gest%C3%A3o_de_Mudan%C3%A7as-blue?style=for-the-badge" alt="GMUD" />
-  <img src="https://img.shields.io/badge/RCA-Root_Cause_Analysis-2F80ED?style=for-the-badge" alt="RCA" />
-</p>
-
----
-
-##  Principais Competências
-
-| Área | Competências |
-| :--- | :--- |
-| **Dados** | Oracle Database, SQL Avançado, PL/SQL, MongoDB, auditoria e qualidade de dados |
-| **Integrações** | APIs REST/SOAP, XML, JSON, análise de logs e troubleshooting |
-| **Sustentação** | RCA, gestão de incidentes críticos, análise de impactos e diagnóstico sistêmico |
-| **Governança** | ITIL, Jira, GMUD, homologação e gestão de mudanças em produção |
-| **Negócios & Controles** | Sistemas B2B, reservas, faturamento, conciliação financeira, auditoria tributária/tarifária (IRRF, IOF) e prevenção de *revenue leakage* |
-| **Automação & Métodos** | Python, Requests, Robot Framework, Selenium, BPM, DMAIC, Scrum e Kanban |
-
----
-
-##  Experiência Profissional
-
-#### **Analista de Sistemas**
-*Sustentação, investigação e evolução de sistemas corporativos críticos do segmento de turismo.*
-
-- **Investigação de incidentes (RCA):** diagnóstico de falhas operacionais complexas, identificação de causas raiz e planos de ação preventivos.
-- **Engenharia e auditoria de dados:** desenvolvimento de consultas avançadas em Oracle SQL e MongoDB, além de rotinas PL/SQL para validação, auditoria e saneamento de dados transacionais.
-- **Integração de sistemas:** troubleshooting de serviços REST e SOAP, análise de payloads XML/JSON e rastreamento de inconsistências entre plataformas.
-- **Auditoria tributária e financeira:** validação de regras de negócio, parametrizações e tributação (incluindo IRRF e IOF), atuando na prevenção de divergências tarifárias e financeiras.
-- **Governança de mudanças:** análise de impactos técnicos e funcionais, homologação, testes funcionais e acompanhamento de implantações em produção via GMUD.
-- **Articulação multidisciplinar:** interface direta entre Negócios, Sustentação e Engenharia de Software.
-
----
-
-> [!NOTE]
-> Em evolução contínua nas frentes de engenharia de dados, automação com Python, arquitetura de sistemas e melhoria contínua de processos.
-
----
-
-##  Formação Acadêmica & Idiomas
-
-**Tecnólogo em Negócios Internacionais e Comércio Exterior**  
-Universidade Anhembi Morumbi | *2018 – 2020*
-
-- 🇧🇷 **Português:** Nativo.
-- 🇺🇸 **Inglês:** Leitura e interpretação técnica avançada (documentação, logs, APIs e arquiteturas).
-
----
-
-##  Projetos & Portfólio
-
-Este espaço reúne estudos, experimentos e soluções práticas voltadas à minha evolução profissional:
-
-- **Oracle SQL & PL/SQL:** consultas analíticas, validações de integridade e auditoria de dados.
-- **Integrações & APIs:** testes e manipulação de estruturas REST/SOAP, XML e JSON.
-- **Python & Automação:** scripts para otimização de rotinas operacionais, análise de dados e testes automatizados.
-- **RCA & Melhoria Contínua:** documentação de cenários de incidentes, análise de causa raiz e aplicação de ferramentas Lean Six Sigma.
-
-> [!TIP]
-> Explore os repositórios fixados abaixo para acompanhar códigos, documentações técnicas e estudos aplicados.
-
----
-
-Contribuições GitHub
-
-
-##  Vamos nos conectar?
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/philipe-minhaqui/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://github.com/PMinhaqui">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://www.youtube.com/channel/UCsrypf9qhJcwHvY9vZ4g4ng" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <a href="https://www.youtube.com/channel/UCsrypf9qhJcwHvY9vZ4g4ng">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
 </p>
 
+---
+
+## Sobre mim
+
+Sou profissional de Tecnologia da Informação, com mais de 8 anos de experiência em ambientes corporativos, atuando na análise, sustentação, diagnóstico e evolução de sistemas.
+
+Ao longo da minha trajetória, desenvolvi experiência na investigação de incidentes, análise de bancos de dados, troubleshooting de integrações e identificação de causas raiz. Minha atuação como Analista de Sistemas no segmento de turismo B2B me proporcionou contato com ecossistemas de alta criticidade e ambientes com grande volume de transações.
+
+Atualmente, trabalho em uma empresa do segmento de **Medicina e Segurança do Trabalho**, ampliando meu contato com processos e soluções tecnológicas desse setor.
+
+Tenho grande interesse em **desenvolvimento de software, arquitetura de sistemas, automação e integração de aplicações**. Gosto de entender como as soluções funcionam, identificar oportunidades de melhoria e transformar problemas reais em possibilidades de desenvolvimento.
+
+Acredito que tecnologia vai além de manter sistemas funcionando: envolve compreender o negócio, conectar informações e construir soluções que gerem valor.
+
+## Competências técnicas
+
+### Banco de dados e manipulação de dados
+
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
+![PLSQL](https://img.shields.io/badge/PL%2FSQL-12324A?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+### Integrações e APIs
+
+![REST](https://img.shields.io/badge/REST-12324A?style=flat-square)
+![SOAP](https://img.shields.io/badge/SOAP-12324A?style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![XML](https://img.shields.io/badge/XML-12324A?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![SoapUI](https://img.shields.io/badge/SoapUI-12324A?style=flat-square)
+
+### Desenvolvimento e automação
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+
+### Dados e análise
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Data Quality](https://img.shields.io/badge/Data_Quality-12324A?style=flat-square)
+
+### Ferramentas e governança
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square)
+![SQL Developer](https://img.shields.io/badge/SQL_Developer-12324A?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![ITIL](https://img.shields.io/badge/ITIL-12324A?style=flat-square)
+![RCA](https://img.shields.io/badge/Root_Cause_Analysis-12324A?style=flat-square)
+
+## Experiência profissional
+
+### Medicina e Segurança do Trabalho
+**Contexto profissional atual**
+
+Atuação em uma empresa do segmento de Medicina e Segurança do Trabalho, ampliando minha experiência com processos, necessidades operacionais e soluções tecnológicas relacionadas ao setor.
+
+### Analista de Sistemas | Turismo B2B
+**Análise, sustentação e evolução de sistemas corporativos**
+
+- **Diagnóstico e RCA:** investigação de incidentes complexos, identificação de causas raiz e análise de recorrências.
+- **Banco de dados:** consultas avançadas em Oracle SQL e MongoDB, scripts PL/SQL, validação e auditoria de dados.
+- **Integrações:** troubleshooting de APIs REST/SOAP, análise de payloads XML/JSON, logs e inconsistências entre plataformas.
+- **Processos financeiros:** validação de regras e parametrizações tributárias, incluindo IRRF e IOF, conciliação e prevenção de perdas financeiras.
+- **Governança de mudanças:** análise de impacto, homologação, testes funcionais e implantações controladas por GMUD.
+- **Integração entre equipes:** interface entre áreas de Negócios, Sustentação e Engenharia de Software.
+
+## Projetos em destaque
+
+### Di Lacerda — Cartão Digital
+
+[![Repositório](https://img.shields.io/badge/Ver_repositório-181717?style=flat-square&logo=github)](https://github.com/PMinhaqui/dilacerda-cartoes)
+
+Cartão de visitas digital com abordagem mobile-first, desenvolvido para representação comercial de soluções corporativas.
+
+**Tecnologias:** HTML, CSS e Vercel.
+
+### Estudos e projetos técnicos
+
+Tenho interesse em desenvolver projetos práticos que conectem análise de sistemas, desenvolvimento e automação, explorando temas como:
+
+- Automação de processos com Python e PowerShell.
+- Consultas, auditoria e qualidade de dados com Oracle SQL.
+- Integração e testes de APIs REST/SOAP.
+- Investigação de causa raiz e melhoria contínua com Lean Six Sigma.
+- Desenvolvimento de aplicações para resolver problemas operacionais.
+
+> Novos projetos e experimentos serão adicionados conforme evoluírem para implementações documentadas.
+
+## Interesses técnicos
+
+Busco aprofundar meus conhecimentos em desenvolvimento de software, engenharia de sistemas, arquitetura de soluções, automação e integração de aplicações.
+
+Tenho interesse em atuar na construção e evolução de sistemas, combinando minha experiência em ambientes corporativos com aprendizado prático e desenvolvimento de soluções.
+
+**Métodos e práticas:** BPM, DMAIC, Scrum, Kanban, ITIL e análise de causa raiz.
+
+## Formação e idiomas
+
+- **Tecnólogo em Negócios Internacionais e Comércio Exterior** — Universidade Anhembi Morumbi (2018–2020).
+- **Português:** nativo.
+- **Inglês:** leitura e interpretação técnica avançada.
+
+---
+
+<details>
+  <summary><strong>Contribuições no GitHub</strong></summary>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PMinhaqui/PMinhaqui/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/PMinhaqui/PMinhaqui/output/github-contribution-grid-snake.svg" width="100%" alt="Animação das contribuições no GitHub">
+  </picture>
+</details>
+
 <p align="center">
-  <i>"Transformando dados em diagnósticos, tecnologia em soluções e complexidade em resultados."</i>
+  <strong>São Paulo, Brasil</strong><br>
+  <i>Investigando problemas. Conectando sistemas. Construindo soluções.</i>
 </p>
